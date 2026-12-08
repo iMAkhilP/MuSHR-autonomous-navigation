@@ -1,0 +1,39 @@
+
+Files:             ros2_recording_0.mcap
+Bag size:          71.1 MiB
+Storage id:        mcap
+ROS Distro:        jazzy
+Duration:          85.450000000s
+Start:             Jan  1 1970 01:00:04.030000000 (4.030000000)
+End:               Jan  1 1970 01:01:29.480000000 (89.480000000)
+Messages:          21643
+Topic information: Topic: /camera/camera_info | Type: sensor_msgs/msg/CameraInfo | Count: 409 | Serialization Format: cdr
+                   Topic: /camera/image_raw | Type: sensor_msgs/msg/Image | Count: 424 | Serialization Format: cdr
+                   Topic: /clock | Type: rosgraph_msgs/msg/Clock | Count: 8208 | Serialization Format: cdr
+                   Topic: /drive | Type: ackermann_msgs/msg/AckermannDriveStamped | Count: 824 | Serialization Format: cdr
+                   Topic: /imu/data | Type: sensor_msgs/msg/Imu | Count: 842 | Serialization Format: cdr
+                   Topic: /imu/velocity | Type: geometry_msgs/msg/Vector3Stamped | Count: 847 | Serialization Format: cdr
+                   Topic: /joint_states | Type: sensor_msgs/msg/JointState | Count: 847 | Serialization Format: cdr
+                   Topic: /map | Type: nav_msgs/msg/OccupancyGrid | Count: 427 | Serialization Format: cdr
+                   Topic: /mushr/autonomy/events | Type: diagnostic_msgs/msg/DiagnosticArray | Count: 4 | Serialization Format: cdr
+                   Topic: /mushr/autonomy/goal | Type: geometry_msgs/msg/PoseStamped | Count: 1 | Serialization Format: cdr
+                   Topic: /mushr/autonomy/plan | Type: nav_msgs/msg/Path | Count: 7 | Serialization Format: cdr
+                   Topic: /mushr/autonomy/prediction | Type: nav_msgs/msg/Path | Count: 781 | Serialization Format: cdr
+                   Topic: /mushr/autonomy/reference_horizon | Type: nav_msgs/msg/Path | Count: 773 | Serialization Format: cdr
+                   Topic: /mushr/autonomy/status | Type: diagnostic_msgs/msg/DiagnosticArray | Count: 807 | Serialization Format: cdr
+                   Topic: /mushr/bridge/diagnostics | Type: diagnostic_msgs/msg/DiagnosticArray | Count: 806 | Serialization Format: cdr
+                   Topic: /mushr/localization/diagnostics | Type: diagnostic_msgs/msg/DiagnosticArray | Count: 334 | Serialization Format: cdr
+                   Topic: /mushr/rgb_perception/diagnostics | Type: diagnostic_msgs/msg/DiagnosticArray | Count: 336 | Serialization Format: cdr
+                   Topic: /mushr/sensor_epoch | Type: std_msgs/msg/UInt64 | Count: 1 | Serialization Format: cdr
+                   Topic: /mushr/wheel_odometry/diagnostics | Type: diagnostic_msgs/msg/DiagnosticArray | Count: 330 | Serialization Format: cdr
+                   Topic: /mushr/wheel_radius | Type: std_msgs/msg/Float64 | Count: 1 | Serialization Format: cdr
+                   Topic: /odometry/filtered | Type: nav_msgs/msg/Odometry | Count: 820 | Serialization Format: cdr
+                   Topic: /perception/camera/detections | Type: vision_msgs/msg/Detection2DArray | Count: 403 | Serialization Format: cdr
+                   Topic: /perception/lidar/occupied_cells | Type: sensor_msgs/msg/PointCloud2 | Count: 409 | Serialization Format: cdr
+                   Topic: /points | Type: sensor_msgs/msg/PointCloud2 | Count: 85 | Serialization Format: cdr
+                   Topic: /scan | Type: sensor_msgs/msg/LaserScan | Count: 410 | Serialization Format: cdr
+                   Topic: /tf | Type: tf2_msgs/msg/TFMessage | Count: 1686 | Serialization Format: cdr
+                   Topic: /tf_static | Type: tf2_msgs/msg/TFMessage | Count: 1 | Serialization Format: cdr
+                   Topic: /wheel/odometry | Type: nav_msgs/msg/Odometry | Count: 820 | Serialization Format: cdr
+Service:           0
+Service information: 

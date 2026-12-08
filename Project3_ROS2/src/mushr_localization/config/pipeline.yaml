@@ -1,0 +1,19 @@
+/**:
+  ros__parameters:
+    use_sim_time: true
+    frame_prefix: ""
+    map_frame: map
+    odom_frame: odom
+    max_gap_s: 0.30
+wheel_odometry:
+  ros__parameters:
+    reorder_s: 0.10
+localization:
+  ros__parameters:
+    reorder_s: 0.30
+    circuit: technical_v1
+    sector_start_m: 0.0
+    sector_length_m: 12.0
+rgb_perception:
+  ros__parameters:
+    reorder_s: 0.10

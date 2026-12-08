@@ -1,0 +1,37 @@
+[INFO] [launch]: All log files can be found below /home/akhil/projects/mushr_ros2_ws/results/autonomous_navigation_demo/full_circuit_three_obstacles/simulation_recording/ros_logs/2026-12-05-15-39-20-454601-Harsh-518124
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [python-1]: process started with pid [518148]
+[INFO] [python-2]: process started with pid [518149]
+[INFO] [python-3]: process started with pid [518150]
+[INFO] [python-4]: process started with pid [518151]
+[INFO] [wait_for_sensor_subscribers-5]: process started with pid [518152]
+[wait_for_sensor_subscribers-5] Localization, raw odometry and RGB subscribers are ready.
+[INFO] [wait_for_sensor_subscribers-5]: process has finished cleanly [pid 518152]
+[INFO] [python-6]: process started with pid [518227]
+[python-6] [INFO] [1796481579.028226242] [mushr_mujoco_bridge]: Physics step 0.01 s, command audit /home/akhil/projects/mushr_ros2_ws/results/autonomous_navigation_demo/full_circuit_three_obstacles/simulation_recording/run_8ww0quhc
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[ERROR] [python-6]: process[python-6] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[ERROR] [python-4]: process[python-4] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[ERROR] [python-3]: process[python-3] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[ERROR] [python-2]: process[python-2] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[ERROR] [python-1]: process[python-1] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+[INFO] [python-6]: sending signal 'SIGTERM' to process[python-6]
+[INFO] [python-4]: sending signal 'SIGTERM' to process[python-4]
+[INFO] [python-3]: sending signal 'SIGTERM' to process[python-3]
+[INFO] [python-2]: sending signal 'SIGTERM' to process[python-2]
+[INFO] [python-1]: sending signal 'SIGTERM' to process[python-1]
+[ERROR] [python-6]: process[python-6] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+[ERROR] [python-4]: process[python-4] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+[ERROR] [python-3]: process[python-3] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+[ERROR] [python-2]: process[python-2] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+[ERROR] [python-1]: process[python-1] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+[INFO] [python-6]: sending signal 'SIGKILL' to process[python-6]
+[INFO] [python-4]: sending signal 'SIGKILL' to process[python-4]
+[INFO] [python-3]: sending signal 'SIGKILL' to process[python-3]
+[INFO] [python-2]: sending signal 'SIGKILL' to process[python-2]
+[INFO] [python-1]: sending signal 'SIGKILL' to process[python-1]
+[ERROR] [python-4]: process has died [pid 518151, exit code -9, cmd '/home/akhil/.local/share/mushr-project3/venv/bin/python /home/akhil/.local/share/mushr-project3/install/mushr_localization/lib/mushr_localization/rgb_perception --ros-args --params-file localization.yaml --params-file /tmp/launch_params_kipp13o6'].
+[ERROR] [python-2]: process has died [pid 518149, exit code -9, cmd '/home/akhil/.local/share/mushr-project3/venv/bin/python /home/akhil/.local/share/mushr-project3/install/mushr_localization/lib/mushr_localization/wheel_odometry --ros-args --params-file localization.yaml --params-file /tmp/launch_params_3orz0yp_'].
+[ERROR] [python-3]: process has died [pid 518150, exit code -9, cmd '/home/akhil/.local/share/mushr-project3/venv/bin/python /home/akhil/.local/share/mushr-project3/install/mushr_localization/lib/mushr_localization/localization --ros-args --params-file localization.yaml --params-file /tmp/launch_params_1_l9f2k0'].
+[ERROR] [python-1]: process has died [pid 518148, exit code -9, cmd '/home/akhil/.local/share/mushr-project3/venv/bin/python /home/akhil/.local/share/mushr-project3/install/mushr_autonomy/lib/mushr_autonomy/autonomy --ros-args --params-file autonomy.yaml --params-file /tmp/launch_params_ywqwylo1'].
+[ERROR] [python-6]: process has died [pid 518227, exit code -9, cmd '/home/akhil/.local/share/mushr-project3/venv/bin/python /home/akhil/.local/share/mushr-project3/install/mushr_mujoco_bridge/lib/mushr_mujoco_bridge/bridge --ros-args --params-file bridge.yaml --params-file /tmp/launch_params_wjc1v1_z'].

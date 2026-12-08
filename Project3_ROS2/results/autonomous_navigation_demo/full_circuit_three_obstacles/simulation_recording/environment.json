@@ -1,0 +1,27 @@
+{
+  "command": [
+    "ros2",
+    "launch",
+    "mushr_autonomy",
+    "autonomy.launch.py",
+    "enabled:=true",
+    "config:=autonomy.yaml",
+    "localization_config:=localization.yaml",
+    "bridge_config:=bridge.yaml"
+  ],
+  "command_cwd": ".",
+  "mode": "lap",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "mujoco": "4.0.1",
+  "arguments": {
+    "mode": "lap",
+    "recording": null,
+    "output": ".",
+    "seed": 11,
+    "obstacles": 3,
+    "require_recorder": true,
+    "duration": null,
+    "factor": 0.5
+  }
+}

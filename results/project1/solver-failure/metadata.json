@@ -1,0 +1,23 @@
+{
+  "upstream_sha": "4cd28c49f97eb0aaba5224dd353c0c8c1b711275",
+  "boxes": [],
+  "physics_timestep_s": 0.01,
+  "events": [
+    {
+      "event": "solver_failure",
+      "time_s": 2.0,
+      "speed_mps": 0.6967285056702571,
+      "acceleration_mps2": -1.5,
+      "status": "failed"
+    }
+  ],
+  "application": "track",
+  "scenario": "solver_failure",
+  "seed": 11,
+  "controller": "mpc",
+  "success": true,
+  "simulation_seconds": 9.399999999999844,
+  "loop_wall_seconds": 1.903174199993373,
+  "recording_version": 2,
+  "physics_sampling": "each_simulation_tick"
+}

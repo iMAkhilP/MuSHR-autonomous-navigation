@@ -1,0 +1,25 @@
+{
+  "control_dt": 0.1,
+  "seeds": [7, 19],
+  "goal_position_m": 0.12,
+  "goal_heading_rad": 0.14,
+  "goal_longitudinal_m_s": 0.035,
+  "goal_lateral_m_s": 0.025,
+  "goal_angular_rad_s": 0.06,
+  "hold_seconds": 1.0,
+  "scenarios": {
+    "straight": {},
+    "circle": {},
+    "s_curve": {},
+    "figure_eight": {},
+    "spline": {},
+    "variable_speed": {},
+    "lateral_offset": {"offset_m": 0.25},
+    "heading_offset": {"heading_rad": 0.30},
+    "terminal": {},
+    "saturation": {"offset_m": 0.42, "heading_rad": -0.35},
+    "strong_curve": {},
+    "solver_failure": {"failure_at_s": 2.0},
+    "disturbance": {"force_at_s": 2.0, "force_duration_s": 0.3, "force_magnitude_n": 8.0}
+  }
+}

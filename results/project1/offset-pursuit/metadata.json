@@ -1,0 +1,15 @@
+{
+  "upstream_sha": "4cd28c49f97eb0aaba5224dd353c0c8c1b711275",
+  "boxes": [],
+  "physics_timestep_s": 0.01,
+  "events": [],
+  "application": "track",
+  "scenario": "lateral_offset",
+  "seed": 11,
+  "controller": "pure_pursuit",
+  "success": true,
+  "simulation_seconds": 10.699999999999816,
+  "loop_wall_seconds": 0.1249927999888314,
+  "recording_version": 2,
+  "physics_sampling": "each_simulation_tick"
+}

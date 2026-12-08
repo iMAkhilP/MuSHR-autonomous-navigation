@@ -1,0 +1,18 @@
+{
+  "seeds": [11,29], "control_hz":10, "timeout_s":34, "cruise_mps":0.58,
+  "known_launch_pose":[0,0,0], "map_bounds":[-2,10,-4,4], "grid_m":0.08,
+  "sensors":{"native_hz":10,"scan_hz":5,"camera_hz":5,"cloud_hz":1,"rays":180,"cloud_rays":72},
+  "walls":[["north_entry",0.7,2,1.8,0.08],["north_exit",6.6,2,1.6,0.08],
+           ["south_entry",0.7,-2,1.8,0.08],["south_exit",6.6,-2,1.6,0.08],
+           ["west",-1.25,0,0.08,2.1],["east",8.3,0,0.08,2.1],
+           ["side_west",2.5,3,0.08,1],["side_east",5.0,3,0.08,1]],
+  "cases":{
+    "straight":{"goals":[[4,0,0]]},
+    "intersection":{"goals":[[3.65,1.4,0.85],[3.85,3.25,1.57]]},
+    "static":{"goals":[[7,0,0]],"objects":[["barrel",3.45,0,0.24,0.24,"cylinder"]]},
+    "dynamic":{"goals":[[7,0,0]],"mover":[4.15,1.5,-1.5,2.0,8.2]},
+    "blockage":{"goals":[[7,0,0]],"mover":[4.5,1.5,0,1.5,3.0]},
+    "noise":{"goals":[[5,0.35,0]],"noise":2.5},
+    "integrated":{"goals":[[7,0,0]],"objects":[["crate",3.55,-0.03,0.23,0.23,"box"],["post",3.55,-1.48,0.18,0.18,"cylinder"]]}
+  }
+}

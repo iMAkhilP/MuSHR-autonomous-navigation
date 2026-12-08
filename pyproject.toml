@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mushr-projects"
+version = "0.2.1"
+description = "MuSHR physical simulation, trajectory tracking and sensor-based navigation"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "numpy<2",
+    "scipy",
+    "mujoco",
+    "cvxpy",
+    "clarabel",
+    "osqp",
+    "pyyaml",
+    "opencv-python-headless==4.11.0.86",
+    "pillow",
+    "matplotlib",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+mushr_projects = ["configs/*/*.json", "_vendor/SHA256SUMS", "_vendor/mushr/LICENSE.md", "_vendor/mushr/*.xml", "_vendor/mushr/cars/base_car/*.xml", "_vendor/mushr/cars/meshes/*.stl", "_vendor/mpc_python/LICENSE", "_vendor/mpc_python/config/*.yaml"]
+

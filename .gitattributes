@@ -1,0 +1,8 @@
+# The vendor integrity manifest hashes the original file bytes.
+/src/mushr_projects/_vendor/** -text
+Project3_ROS2/results/autonomous_navigation_demo/full_circuit_three_obstacles/autonomous_navigation_replay.mp4 filter=lfs diff=lfs merge=lfs -text
+results/project2/full_lap_3_obstacles/autonomous_navigation_replay.mp4 filter=lfs diff=lfs merge=lfs -text
+Project3_ROS2/results/autonomous_navigation_demo/full_circuit_three_obstacles/ros2_recording/ros2_recording_0.mcap filter=lfs diff=lfs merge=lfs -text
+*.sh text eol=lf
+*.bash text eol=lf
+*.py text eol=lf

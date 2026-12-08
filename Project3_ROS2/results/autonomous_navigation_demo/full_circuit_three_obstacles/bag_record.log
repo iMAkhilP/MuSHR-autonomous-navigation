@@ -1,0 +1,46 @@
+[INFO] [1796481430.088337613] [rosbag2_recorder]: Event publisher thread: Started
+[INFO] [1796481430.094405244] [rosbag2_recorder]: Starting recording to '/home/akhil/projects/mushr_ros2_ws/results/autonomous_navigation_demo/full_circuit_three_obstacles/ros2_recording'
+[INFO] [1796481430.129014879] [rosbag2_recorder]: Listening for topics...
+[INFO] [1796481430.129123000] [rosbag2_recorder]: Recording...
+[INFO] [1796481430.129086593] [rosbag2_recorder]: Topics discovery started.
+[INFO] [1796481430.129239700] [rosbag2_recorder]: use_sim_time set, waiting for /clock before starting recording...
+[INFO] [1796481586.511972611] [rosbag2_recorder]: Sim time /clock found, starting recording.
+[INFO] [1796481593.860187188] [rosbag2_recorder]: Subscribed to topic '/mushr/autonomy/prediction'
+[INFO] [1796481594.048242920] [rosbag2_recorder]: Subscribed to topic '/map'
+[INFO] [1796481594.048532965] [rosbag2_recorder]: Overriding subscription profile for /mushr/autonomy/plan
+[INFO] [1796481594.050627735] [rosbag2_recorder]: Subscribed to topic '/mushr/autonomy/plan'
+[INFO] [1796481595.476414707] [rosbag2_recorder]: Subscribed to topic '/points'
+[INFO] [1796481595.477177822] [rosbag2_recorder]: Overriding subscription profile for /mushr/autonomy/goal
+[INFO] [1796481595.495161501] [rosbag2_recorder]: Subscribed to topic '/mushr/autonomy/goal'
+[INFO] [1796481595.516245925] [rosbag2_recorder]: Subscribed to topic '/joint_states'
+[INFO] [1796481595.540316153] [rosbag2_recorder]: Subscribed to topic '/imu/velocity'
+[INFO] [1796481595.567456769] [rosbag2_recorder]: Overriding subscription profile for /mushr/sensor_epoch
+[INFO] [1796481595.599216548] [rosbag2_recorder]: Subscribed to topic '/mushr/sensor_epoch'
+[INFO] [1796481595.606932497] [rosbag2_recorder]: Subscribed to topic '/mushr/autonomy/reference_horizon'
+[INFO] [1796481595.629768741] [rosbag2_recorder]: Subscribed to topic '/camera/image_raw'
+[INFO] [1796481595.896040556] [rosbag2_recorder]: Subscribed to topic '/tf'
+[INFO] [1796481596.044204465] [rosbag2_recorder]: Subscribed to topic '/imu/data'
+[INFO] [1796481598.097132968] [rosbag2_recorder]: Subscribed to topic '/mushr/autonomy/events'
+[INFO] [1796481599.724950744] [rosbag2_recorder]: Subscribed to topic '/drive'
+[INFO] [1796481600.421750848] [rosbag2_recorder]: Subscribed to topic '/clock'
+[INFO] [1796481600.588055613] [rosbag2_recorder]: Subscribed to topic '/wheel/odometry'
+[INFO] [1796481600.588374806] [rosbag2_recorder]: Overriding subscription profile for /tf_static
+[INFO] [1796481600.589566224] [rosbag2_recorder]: Subscribed to topic '/tf_static'
+[INFO] [1796481600.591862497] [rosbag2_recorder]: Subscribed to topic '/odometry/filtered'
+[INFO] [1796481600.787460393] [rosbag2_recorder]: Subscribed to topic '/scan'
+[INFO] [1796481600.790143503] [rosbag2_recorder]: Subscribed to topic '/perception/lidar/occupied_cells'
+[INFO] [1796481620.276819633] [rosbag2_recorder]: Overriding subscription profile for /mushr/wheel_radius
+[INFO] [1796481620.279555429] [rosbag2_recorder]: Subscribed to topic '/mushr/wheel_radius'
+[INFO] [1796481600.338059802] [rosbag2_recorder]: Subscribed to topic '/camera/camera_info'
+[INFO] [1796481600.340707385] [rosbag2_recorder]: Subscribed to topic '/mushr/rgb_perception/diagnostics'
+[INFO] [1796481600.342672477] [rosbag2_recorder]: Subscribed to topic '/mushr/localization/diagnostics'
+[INFO] [1796481602.760242295] [rosbag2_recorder]: Subscribed to topic '/perception/camera/detections'
+[INFO] [1796481602.761913162] [rosbag2_recorder]: Subscribed to topic '/mushr/bridge/diagnostics'
+[INFO] [1796481602.763577210] [rosbag2_recorder]: Subscribed to topic '/mushr/autonomy/status'
+[INFO] [1796481602.765723896] [rosbag2_recorder]: Subscribed to topic '/mushr/wheel_odometry/diagnostics'
+[INFO] [1796481602.765801549] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1796481602.765817168] [rosbag2_recorder]: Topics discovery stopped.
+[INFO] [1796481762.711301640] [rosbag2_recorder]: Pausing recording.
+[INFO] [1796481762.736224515] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1796481762.785792209] [rosbag2_recorder]: Recording stopped
+[INFO] [1796481762.833706745] [rosbag2_recorder]: Event publisher thread: Exited

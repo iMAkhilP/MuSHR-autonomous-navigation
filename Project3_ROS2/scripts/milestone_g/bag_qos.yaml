@@ -1,0 +1,25 @@
+/tf_static:
+  history: keep_last
+  depth: 10
+  reliability: reliable
+  durability: transient_local
+/mushr/autonomy/plan:
+  history: keep_last
+  depth: 1
+  reliability: reliable
+  durability: transient_local
+/mushr/autonomy/goal:
+  history: keep_last
+  depth: 1
+  reliability: reliable
+  durability: transient_local
+/mushr/wheel_radius:
+  history: keep_last
+  depth: 1
+  reliability: reliable
+  durability: transient_local
+/mushr/sensor_epoch:
+  history: keep_last
+  depth: 1
+  reliability: reliable
+  durability: transient_local

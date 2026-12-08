@@ -1,0 +1,11 @@
+{
+  "terminal.integrated.profiles.linux": {
+    "MuSHR ROS 2 Jazzy": {
+      "path": "/bin/bash",
+      "args": ["--rcfile", "${workspaceFolder}/.vscode/ros-jazzy.bash", "-i"]
+    }
+  },
+  "terminal.integrated.defaultProfile.linux": "MuSHR ROS 2 Jazzy",
+  "python.defaultInterpreterPath": "/usr/bin/python3",
+  "python.terminal.activateEnvironment": false
+}

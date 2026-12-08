@@ -1,0 +1,23 @@
+{
+  "epochs": [
+    [
+      0,
+      191827515376504
+    ]
+  ],
+  "clock_reversals": [],
+  "first_clock": [
+    0,
+    191827203940710
+  ],
+  "last_clock": [
+    86620000000,
+    192011184836075
+  ],
+  "recorder_clock_reader_monotonic_ns": 191827516759195,
+  "release_monotonic_ns": 191827519287659,
+  "recorder_topics_ready": [
+    9790000000,
+    191853651484617
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "upstream_sha": "4cd28c49f97eb0aaba5224dd353c0c8c1b711275",
+  "boxes": [],
+  "physics_timestep_s": 0.01,
+  "events": [
+    {
+      "event": "force_start",
+      "time_s": 2.0,
+      "body": "buddy",
+      "world_force_n": [
+        -0.0,
+        8.0,
+        0.0
+      ]
+    },
+    {
+      "event": "force_end",
+      "time_s": 2.3000000000000003,
+      "body": "buddy",
+      "world_force_n": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "application": "track",
+  "scenario": "disturbance",
+  "seed": 11,
+  "controller": "pure_pursuit",
+  "success": true,
+  "simulation_seconds": 10.799999999999814,
+  "loop_wall_seconds": 0.11402680000173859,
+  "recording_version": 2,
+  "physics_sampling": "each_simulation_tick"
+}

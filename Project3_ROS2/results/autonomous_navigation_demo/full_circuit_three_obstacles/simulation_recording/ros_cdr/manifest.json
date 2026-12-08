@@ -1,0 +1,102 @@
+{
+  "00.cdr": {
+    "topic": "/joint_states",
+    "type": "sensor_msgs/msg/JointState"
+  },
+  "01.cdr": {
+    "topic": "/imu/data",
+    "type": "sensor_msgs/msg/Imu"
+  },
+  "02.cdr": {
+    "topic": "/imu/velocity",
+    "type": "geometry_msgs/msg/Vector3Stamped"
+  },
+  "03.cdr": {
+    "topic": "/scan",
+    "type": "sensor_msgs/msg/LaserScan"
+  },
+  "04.cdr": {
+    "topic": "/points",
+    "type": "sensor_msgs/msg/PointCloud2"
+  },
+  "05.cdr": {
+    "topic": "/camera/image_raw",
+    "type": "sensor_msgs/msg/Image"
+  },
+  "06.cdr": {
+    "topic": "/camera/camera_info",
+    "type": "sensor_msgs/msg/CameraInfo"
+  },
+  "07.cdr": {
+    "topic": "/odometry/filtered",
+    "type": "nav_msgs/msg/Odometry"
+  },
+  "08.cdr": {
+    "topic": "/wheel/odometry",
+    "type": "nav_msgs/msg/Odometry"
+  },
+  "09.cdr": {
+    "topic": "/map",
+    "type": "nav_msgs/msg/OccupancyGrid"
+  },
+  "10.cdr": {
+    "topic": "/perception/lidar/occupied_cells",
+    "type": "sensor_msgs/msg/PointCloud2"
+  },
+  "11.cdr": {
+    "topic": "/perception/camera/detections",
+    "type": "vision_msgs/msg/Detection2DArray"
+  },
+  "12.cdr": {
+    "topic": "/drive",
+    "type": "ackermann_msgs/msg/AckermannDriveStamped"
+  },
+  "13.cdr": {
+    "topic": "/mushr/autonomy/plan",
+    "type": "nav_msgs/msg/Path"
+  },
+  "14.cdr": {
+    "topic": "/mushr/autonomy/goal",
+    "type": "geometry_msgs/msg/PoseStamped"
+  },
+  "15.cdr": {
+    "topic": "/mushr/autonomy/reference_horizon",
+    "type": "nav_msgs/msg/Path"
+  },
+  "16.cdr": {
+    "topic": "/mushr/autonomy/prediction",
+    "type": "nav_msgs/msg/Path"
+  },
+  "17.cdr": {
+    "topic": "/mushr/autonomy/events",
+    "type": "diagnostic_msgs/msg/DiagnosticArray"
+  },
+  "18.cdr": {
+    "topic": "/mushr/autonomy/status",
+    "type": "diagnostic_msgs/msg/DiagnosticArray"
+  },
+  "19.cdr": {
+    "topic": "/mushr/bridge/diagnostics",
+    "type": "diagnostic_msgs/msg/DiagnosticArray"
+  },
+  "20.cdr": {
+    "topic": "/mushr/localization/diagnostics",
+    "type": "diagnostic_msgs/msg/DiagnosticArray"
+  },
+  "21.cdr": {
+    "topic": "/mushr/wheel_odometry/diagnostics",
+    "type": "diagnostic_msgs/msg/DiagnosticArray"
+  },
+  "22.cdr": {
+    "topic": "/mushr/rgb_perception/diagnostics",
+    "type": "diagnostic_msgs/msg/DiagnosticArray"
+  },
+  "23.cdr": {
+    "topic": "/tf",
+    "type": "tf2_msgs/msg/TFMessage"
+  },
+  "24.cdr": {
+    "topic": "/tf_static",
+    "type": "tf2_msgs/msg/TFMessage"
+  }
+}

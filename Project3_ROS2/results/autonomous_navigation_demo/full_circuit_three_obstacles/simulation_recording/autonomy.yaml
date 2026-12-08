@@ -1,0 +1,14 @@
+autonomy:
+  ros__parameters:
+    circuit: technical_v1
+    control_phase_ticks: 2
+    enabled: false
+    full_circuit: true
+    native_max_age_s: 0.16
+    perception_max_age_s: 0.55
+    sector_length_m: 12.0
+    sector_start_m: 0.0
+    source_max_age_s: 0.3
+    trace_path: autonomy.jsonl
+    use_sim_time: true
+    wall_max_age_s: 1.3

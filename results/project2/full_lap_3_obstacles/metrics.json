@@ -1,0 +1,54 @@
+{
+  "success": true,
+  "completed_laps": 1,
+  "sim_seconds": 81.10000000000001,
+  "target_m": 44.000000000000284,
+  "physical_progress_m": 43.99573863691263,
+  "estimated_progress_m": 44.000000000000284,
+  "driven_m": 44.14959455616294,
+  "cte_rmse_m": 0.24761365615552544,
+  "heading_rmse_rad": 0.10789992893836121,
+  "terminal_error_m": 0.004654567771123951,
+  "terminal_speed_mps": -0.001640293678721995,
+  "status_counts": {
+    "ok": 794,
+    "hold": 18
+  },
+  "contacts": [],
+  "minimum_clearance_m": 0.2972786512672204,
+  "minimum_barrier_clearance_m": 0.3622014880536999,
+  "minimum_obstacle_clearance_m": 0.2972786512672204,
+  "stop_hold_s": 1.2,
+  "final_estimation_error_m": 0.0008160881244202898,
+  "events": [
+    {
+      "time": 12.8,
+      "station": 5.789366246241692,
+      "event": "obstructed_bypass",
+      "join_station": 14.31106800077144,
+      "occupied_cells": 465
+    },
+    {
+      "time": 29.8,
+      "station": 14.286154161168616,
+      "event": "rejoined",
+      "lateral_m": 0.009021726743585525
+    },
+    {
+      "time": 53.800000000000004,
+      "station": 31.637519522922226,
+      "event": "obstructed_bypass",
+      "join_station": 40.15838756946216,
+      "occupied_cells": 857
+    },
+    {
+      "time": 70.8,
+      "station": 40.133441403063266,
+      "event": "rejoined",
+      "lateral_m": 0.012400649480894994
+    }
+  ],
+  "launch_scan_points": 173,
+  "accepted_launch_scan_updates": 0,
+  "accepted_wall_scan_updates": 406
+}

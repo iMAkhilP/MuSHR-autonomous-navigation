@@ -1,0 +1,34 @@
+/outputs/
+/third_party/mpc_python/
+/build/
+/dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.env
+.venv/
+MUJOCO_LOG.TXT
+
+# IDE caches and generated OS files
+.vs/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Project 3 ROS 2 workspace and local runtime artifacts
+/Project3_ROS2/.bridge-deps/
+/Project3_ROS2/build/
+/Project3_ROS2/install/
+/Project3_ROS2/log/
+/Project3_ROS2/standalone/
+/Project3_ROS2/outputs/
+/Project3_ROS2/**/.mypy_cache/
+/Project3_ROS2/**/.ruff_cache/
+/Project3_ROS2/**/*.tmp
+/Project3_ROS2/.agents/
+/Project3_ROS2/.aws/
+/Project3_ROS2/.codex/
+
+# ROS 2 generated latest-log directory symlink
+/Project3_ROS2/results/**/ros_logs/latest
