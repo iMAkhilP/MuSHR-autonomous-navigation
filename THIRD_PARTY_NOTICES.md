@@ -8,7 +8,7 @@ The bundled MuSHR vehicle model, scene configuration, and mesh assets are derive
 
 ## MPC implementation
 
-The project bundles CVXPY-based MPC code, trajectory utilities, and configuration files from Marcello Carfagno's `mpc_python` project. The [bundled MIT license](src/mushr_projects/_vendor/mpc_python/LICENSE) is retained alongside the source.
+The project bundles CVXPY-based MPC code, trajectory utilities, and configuration files from [Marcello Carfagno's `mpc_python` project](https://github.com/mcarfagno/mpc_python). The [bundled MIT license](src/mushr_projects/_vendor/mpc_python/LICENSE) is retained alongside the source.
 
 ## PythonRobotics references
 
