@@ -55,10 +55,12 @@ def trajectory(recording, ref, truth, telemetry, overlays, events):
     chart(ax,*telemetry['odometry'][:,:2].T,'Raw odometry',ORANGE,alpha=.85)
     chart(ax,*telemetry['ekf'][:,:2].T,'EKF',BLUE)
     chart(ax,*truth[:,1:3].T,'Physical rear axle','#1e293b',alpha=.8)
+    bypass_label = 'Active bypass'
     for event in events:
         row = next(r for r in overlays if r['time']>=event['time'])
         if row['route'] and event['event']=='obstructed_bypass':
-            chart(ax,*np.asarray(row['route']).T,'Active bypass',GREEN,linestyle='--')
+            chart(ax,*np.asarray(row['route']).T,bypass_label,GREEN,linestyle='--')
+            bypass_label = None
         point = truth[np.argmin(abs(truth[:,0]-event['time'])),1:3]
         ax.scatter(*point,c=GREEN,s=24,zorder=4)
         ax.annotate(event['event'].replace('_',' '),point,xytext=(8,9),textcoords='offset points',fontsize=8)
